@@ -1,0 +1,1 @@
+ - Market Segmentation Analysis on McDonald's data
